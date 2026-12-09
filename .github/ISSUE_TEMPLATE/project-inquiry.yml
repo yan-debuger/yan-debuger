@@ -1,0 +1,30 @@
+name: Project inquiry
+description: Ask Yan's Debugger Crew to fix something or build something.
+title: "[Inquiry] "
+labels: ["inquiry"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reaching out. Issues here are public, so leave out anything you wouldn't post on a public page. If we need to swap private details, we can set that up in the thread.
+  - type: textarea
+    id: need
+    attributes:
+      label: What do you need?
+      description: A bug to fix, a feature or agent to build, a tool to get working. A few sentences is plenty.
+    validations:
+      required: true
+  - type: input
+    id: repo
+    attributes:
+      label: Repo or project link
+      description: Leave blank if it's private.
+  - type: input
+    id: timeline
+    attributes:
+      label: Timeline
+      placeholder: e.g. this week, within a month, no rush
+  - type: input
+    id: budget
+    attributes:
+      label: Budget range (optional)
