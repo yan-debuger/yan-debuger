@@ -38,4 +38,6 @@ Under review:
 
 [Open a project inquiry](https://github.com/yan-debuger/yan-debuger/issues/new?template=project-inquiry.yml) on this repo. Tell me what's broken or what you want built, link the repo if it's public, and give me a rough timeline. I'll reply in the issue.
 
-中文项目也接，直接用中文开 issue 就行。
+If you'd rather not post in public, email me at [435443411@qq.com](mailto:435443411@qq.com).
+
+中文项目也接，用中文开 issue 或发邮件都行。
