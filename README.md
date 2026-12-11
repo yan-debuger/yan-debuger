@@ -29,7 +29,7 @@ Upstream status checked on December 11, 2026. [Live merged PRs](https://github.c
 ### Open pull requests
 
 <details>
-<summary>15 open on December 11, 2026</summary>
+<summary>16 open on December 11, 2026</summary>
 
 - [agentscope-ai/agentscope #4662](https://github.com/agentscope-ai/agentscope/pull/4662) — four formatters slipped a user message between tool responses, which OpenAI-compatible endpoints reject.
 - [agentscope-ai/QwenPaw #9149](https://github.com/agentscope-ai/QwenPaw/pull/9149) — preserves the unread portion of a truncated line.
@@ -40,6 +40,7 @@ Upstream status checked on December 11, 2026. [Live merged PRs](https://github.c
 - [infiniflow/ragflow #23380](https://github.com/infiniflow/ragflow/pull/23380) — documents with the same hit count came back in a random order on every query.
 - [infiniflow/ragflow #23381](https://github.com/infiniflow/ragflow/pull/23381) — passes the candidate count to reranking providers when the caller omits the result limit.
 - [infiniflow/ragflow #23382](https://github.com/infiniflow/ragflow/pull/23382) — continues resolving template references when an optional value is missing.
+- [infiniflow/ragflow #23519](https://github.com/infiniflow/ragflow/pull/23519) — keeps a queued cleanup task from removing indexed documents after deletion sync is turned off.
 - [langgenius/dify #48089](https://github.com/langgenius/dify/pull/48089) — Swagger 2.0 tools dropped `body` and `formData` parameters.
 - [OpenBMB/PilotDeck #773](https://github.com/OpenBMB/PilotDeck/pull/773) — preserves the UTF-8 byte-order mark when checking whether a file has changed.
 - [openclaw/openclaw #215632](https://github.com/openclaw/openclaw/pull/215632) — Voice Wake and push-to-talk ignored the microphone picked in Settings.
