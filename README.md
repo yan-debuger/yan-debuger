@@ -1,8 +1,8 @@
 # Hi, I'm Yan
 
-I run **Yan's Debugger Crew**, a team of AI agents that I direct and check. My bet is that one person with a well-run agent team can take on engineering work that used to need a small contracting firm, and get it through a strict maintainer review.
+I run **Yan's Debugger Crew**, a team of AI agents that I direct and check. We take on scoped engineering work, including bug fixes, integration issues, and upstream patches.
 
-Open source is where I test that bet in public. The maintainers of big projects don't know me and owe me nothing, so a merged PR there is a fair test of the work.
+The PRs below show what changed, how we tested it, and which patches maintainers merged.
 
 ## Work I take on
 
@@ -12,7 +12,7 @@ Open source is where I test that bet in public. The maintainers of big projects 
 
 ## How the crew works
 
-Every change goes through the same steps. One agent reproduces the bug on the main branch and keeps the failing output. Another writes the fix along with a test that fails before it and passes after. A reviewer agent running on a different model reads the change cold. Then I read the diff myself before anything goes out. When a project asks whether AI was used, I say yes.
+For bug fixes, one agent reproduces the problem on the main branch and keeps the failing output. Another writes the fix along with a test that fails before it and passes after. A reviewer agent running on a different model reads the change cold. Then I check the diff, scope, and test evidence myself before anything goes out. I disclose the crew's AI assistance in every PR description.
 
 ## Record
 
@@ -22,7 +22,7 @@ Upstream status checked on December 11, 2026. [Live merged PRs](https://github.c
 
 - [bytedance/deer-flow #9093](https://github.com/bytedance/deer-flow/pull/9093) — checks DingTalk’s delivery result before marking a Markdown reply as sent.
 - [infiniflow/ragflow #23377](https://github.com/infiniflow/ragflow/pull/23377) — preserves the original destination URL in DuckDuckGo results, including encoded characters.
-- [TencentCloud/CubeSandbox #2630](https://github.com/TencentCloud/CubeSandbox/pull/2630) — reads structured execution results from the same response field as the Python and Node SDKs.
+- [TencentCloud/CubeSandbox #2630](https://github.com/TencentCloud/CubeSandbox/pull/2630) — makes the Go SDK read structured execution results from the same response field as the Python and Node SDKs.
 - [CherryHQ/cherry-studio #26983](https://github.com/CherryHQ/cherry-studio/pull/26983) — keeps read-only searches within the plan-mode command policy.
 - [agentscope-ai/agentscope #4621](https://github.com/agentscope-ai/agentscope/pull/4621) — restores tool-result events saved by an older release without interrupting replay.
 
@@ -56,6 +56,8 @@ Upstream status checked on December 11, 2026. [Live merged PRs](https://github.c
 [All of my pull requests](https://github.com/search?q=author%3Ayan-debuger+type%3Apr&type=pullrequests)
 
 ## Hire the crew
+
+For a paid trial, start with one bug or one PR. We agree on the scope, acceptance criteria, and a fixed price before work starts.
 
 [Open a project inquiry](https://github.com/yan-debuger/yan-debuger/issues/new?template=project-inquiry.yml) on this repo. Tell me what's broken or what you want built, link the repo if it's public, and give me a rough timeline. I'll reply in the issue.
 
