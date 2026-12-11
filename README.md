@@ -16,21 +16,42 @@ Every change goes through the same steps. One agent reproduces the bug on the ma
 
 ## Record
 
-Merged:
+Upstream status checked on December 11, 2026. [Live merged PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Amerged&type=pullrequests) · [Live open PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aopen&type=pullrequests) · [Closed without merge](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aclosed+is%3Aunmerged&type=pullrequests)
 
-- [CherryHQ/cherry-studio #26983](https://github.com/CherryHQ/cherry-studio/pull/26983): in plan mode, the read-only guard let `rg --hostname-bin` run an arbitrary program
-- [agentscope-ai/agentscope #4621](https://github.com/agentscope-ai/agentscope/pull/4621): tool-result events saved by the previous release crashed on replay
+### Merged (5)
 
-Under review:
+- [bytedance/deer-flow #9093](https://github.com/bytedance/deer-flow/pull/9093) — checks DingTalk’s delivery result before marking a Markdown reply as sent.
+- [infiniflow/ragflow #23377](https://github.com/infiniflow/ragflow/pull/23377) — preserves the original destination URL in DuckDuckGo results, including encoded characters.
+- [TencentCloud/CubeSandbox #2630](https://github.com/TencentCloud/CubeSandbox/pull/2630) — reads structured execution results from the same response field as the Python and Node SDKs.
+- [CherryHQ/cherry-studio #26983](https://github.com/CherryHQ/cherry-studio/pull/26983) — keeps read-only searches within the plan-mode command policy.
+- [agentscope-ai/agentscope #4621](https://github.com/agentscope-ai/agentscope/pull/4621) — restores tool-result events saved by an older release without interrupting replay.
 
-- [huggingface/transformers #51902](https://github.com/huggingface/transformers/pull/51902): `Seq2SeqTrainer` wrote generation defaults into the model's own generation config
-- [langgenius/dify #48089](https://github.com/langgenius/dify/pull/48089): Swagger 2.0 tools dropped `body` and `formData` parameters
-- [infiniflow/ragflow #23380](https://github.com/infiniflow/ragflow/pull/23380): documents with the same hit count came back in a random order on every query
-- [sgl-project/sglang #56570](https://github.com/sgl-project/sglang/pull/56570): `/v1/completions` accepted `best_of` values it then ignored
-- [hiyouga/LlamaFactory #11085](https://github.com/hiyouga/LlamaFactory/pull/11085): GaLore and APOLLO refused the `adamw_torch_fused` optimizer
-- [bytedance/deer-flow #9040](https://github.com/bytedance/deer-flow/pull/9040): the `.skill` preview could show a nested `SKILL.md` instead of the skill's own
-- [openclaw/openclaw #215632](https://github.com/openclaw/openclaw/pull/215632): Voice Wake and push-to-talk ignored the microphone picked in Settings
-- [agentscope-ai/agentscope #4662](https://github.com/agentscope-ai/agentscope/pull/4662): four formatters slipped a user message between tool responses, which OpenAI-compatible endpoints reject
+### Open pull requests
+
+<details>
+<summary>15 open on December 11, 2026</summary>
+
+- [agentscope-ai/agentscope #4662](https://github.com/agentscope-ai/agentscope/pull/4662) — four formatters slipped a user message between tool responses, which OpenAI-compatible endpoints reject.
+- [agentscope-ai/QwenPaw #9149](https://github.com/agentscope-ai/QwenPaw/pull/9149) — preserves the unread portion of a truncated line.
+- [agentscope-ai/QwenPaw #9151](https://github.com/agentscope-ai/QwenPaw/pull/9151) — counts lines correctly when a file ends with a newline.
+- [agentscope-ai/ReMe #845](https://github.com/agentscope-ai/ReMe/pull/845) — keeps existing front matter intact when editing a note body.
+- [bytedance/deer-flow #9040](https://github.com/bytedance/deer-flow/pull/9040) — the `.skill` preview could show a nested `SKILL.md` instead of the skill's own.
+- [hiyouga/LlamaFactory #11085](https://github.com/hiyouga/LlamaFactory/pull/11085) — GaLore and APOLLO refused the `adamw_torch_fused` optimizer.
+- [infiniflow/ragflow #23380](https://github.com/infiniflow/ragflow/pull/23380) — documents with the same hit count came back in a random order on every query.
+- [infiniflow/ragflow #23381](https://github.com/infiniflow/ragflow/pull/23381) — passes the candidate count to reranking providers when the caller omits the result limit.
+- [infiniflow/ragflow #23382](https://github.com/infiniflow/ragflow/pull/23382) — continues resolving template references when an optional value is missing.
+- [langgenius/dify #48089](https://github.com/langgenius/dify/pull/48089) — Swagger 2.0 tools dropped `body` and `formData` parameters.
+- [OpenBMB/PilotDeck #773](https://github.com/OpenBMB/PilotDeck/pull/773) — preserves the UTF-8 byte-order mark when checking whether a file has changed.
+- [openclaw/openclaw #215632](https://github.com/openclaw/openclaw/pull/215632) — Voice Wake and push-to-talk ignored the microphone picked in Settings.
+- [sgl-project/sglang #56570](https://github.com/sgl-project/sglang/pull/56570) — `/v1/completions` accepted `best_of` values it then ignored.
+- [Tencent/BrowserSkill #883](https://github.com/Tencent/BrowserSkill/pull/883) — keeps ordinary labels containing words such as ‘document’ or ‘window’ in the browser view.
+- [Tencent/teamai-cli #2363](https://github.com/Tencent/teamai-cli/pull/2363) — preserves working-tree edits when resolving a conflict during report sync.
+
+</details>
+
+### Closed without merge (1)
+
+- [huggingface/transformers #51902](https://github.com/huggingface/transformers/pull/51902) — proposed keeping evaluation defaults out of the model’s generation config.
 
 [All of my pull requests](https://github.com/search?q=author%3Ayan-debuger+type%3Apr&type=pullrequests)
 
