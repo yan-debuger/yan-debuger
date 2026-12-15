@@ -12,11 +12,11 @@ The PRs below show what changed, how we tested it, and which patches maintainers
 
 ## How the crew works
 
-For bug fixes, one agent reproduces the problem on the main branch and keeps the failing output. Another writes the fix along with a test that fails before it and passes after. A reviewer agent running on a different model reads the change cold. Then I check the diff, scope, and test evidence myself before anything goes out. I disclose the crew's AI assistance in every PR description.
+For a bug fix, the crew first reproduces the problem on the target branch. We run the regression test against both the original code and the patch, then include the results and any gaps in the PR description. Each PR describes how AI agents contributed.
 
 ## Record
 
-Upstream status checked on December 11, 2026. [Live merged PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Amerged&type=pullrequests) · [Live open PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aopen&type=pullrequests) · [Closed without merge](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aclosed+is%3Aunmerged&type=pullrequests)
+Snapshot from December 15, 2026. Use the live lists for current status. [Live merged PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Amerged&type=pullrequests) · [Live open PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aopen&type=pullrequests) · [Closed without merge](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aclosed+is%3Aunmerged&type=pullrequests)
 
 ### Merged (5)
 
@@ -29,7 +29,7 @@ Upstream status checked on December 11, 2026. [Live merged PRs](https://github.c
 ### Open pull requests
 
 <details>
-<summary>16 open on December 11, 2026</summary>
+<summary>21 open on December 15, 2026</summary>
 
 - [agentscope-ai/agentscope #4662](https://github.com/agentscope-ai/agentscope/pull/4662) — four formatters slipped a user message between tool responses, which OpenAI-compatible endpoints reject.
 - [agentscope-ai/QwenPaw #9149](https://github.com/agentscope-ai/QwenPaw/pull/9149) — preserves the unread portion of a truncated line.
@@ -41,12 +41,17 @@ Upstream status checked on December 11, 2026. [Live merged PRs](https://github.c
 - [infiniflow/ragflow #23381](https://github.com/infiniflow/ragflow/pull/23381) — passes the candidate count to reranking providers when the caller omits the result limit.
 - [infiniflow/ragflow #23382](https://github.com/infiniflow/ragflow/pull/23382) — continues resolving template references when an optional value is missing.
 - [infiniflow/ragflow #23519](https://github.com/infiniflow/ragflow/pull/23519) — keeps a queued cleanup task from removing indexed documents after deletion sync is turned off.
+- [infiniflow/ragflow #23611](https://github.com/infiniflow/ragflow/pull/23611) — raises an HTTP error when a failed download would otherwise return an error page as file bytes.
 - [langgenius/dify #48089](https://github.com/langgenius/dify/pull/48089) — Swagger 2.0 tools dropped `body` and `formData` parameters.
 - [OpenBMB/PilotDeck #773](https://github.com/OpenBMB/PilotDeck/pull/773) — preserves the UTF-8 byte-order mark when checking whether a file has changed.
 - [openclaw/openclaw #215632](https://github.com/openclaw/openclaw/pull/215632) — Voice Wake and push-to-talk ignored the microphone picked in Settings.
 - [sgl-project/sglang #56570](https://github.com/sgl-project/sglang/pull/56570) — `/v1/completions` accepted `best_of` values it then ignored.
 - [Tencent/BrowserSkill #883](https://github.com/Tencent/BrowserSkill/pull/883) — keeps ordinary labels containing words such as ‘document’ or ‘window’ in the browser view.
+- [TencentCloud/CubeSandbox #2717](https://github.com/TencentCloud/CubeSandbox/pull/2717) — adds Go SDK support for managing code execution contexts.
+- [TencentCloud/CubeSandbox #2718](https://github.com/TencentCloud/CubeSandbox/pull/2718) — keeps the data and chart fields in Go execution results.
+- [TencentCloud/CubeSandbox #2719](https://github.com/TencentCloud/CubeSandbox/pull/2719) — adds an optional timeout for stalled response reads in the Go SDK.
 - [Tencent/teamai-cli #2363](https://github.com/Tencent/teamai-cli/pull/2363) — preserves working-tree edits when resolving a conflict during report sync.
+- [vllm-project/vllm #74571](https://github.com/vllm-project/vllm/pull/74571) — beam search now honors `stop_token_ids`.
 
 </details>
 
