@@ -16,7 +16,7 @@ For a bug fix, the crew first reproduces the problem on the target branch. We ru
 
 ## Record
 
-Snapshot from December 15, 2026. Use the live lists for current status. [Live merged PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Amerged&type=pullrequests) · [Live open PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aopen&type=pullrequests) · [Closed without merge](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aclosed+is%3Aunmerged&type=pullrequests)
+Snapshot from December 16, 2026. Use the live lists for current status. [Live merged PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Amerged&type=pullrequests) · [Live open PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aopen&type=pullrequests) · [Closed without merge](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aclosed+is%3Aunmerged&type=pullrequests)
 
 ### Merged (5)
 
@@ -29,9 +29,9 @@ Snapshot from December 15, 2026. Use the live lists for current status. [Live me
 ### Open pull requests
 
 <details>
-<summary>21 open on December 15, 2026</summary>
+<summary>22 open on December 16, 2026</summary>
 
-- [agentscope-ai/agentscope #4662](https://github.com/agentscope-ai/agentscope/pull/4662) — four formatters slipped a user message between tool responses, which OpenAI-compatible endpoints reject.
+- [QwenLM/qwen-code #20733](https://github.com/QwenLM/qwen-code/pull/20733) — refreshes the model’s tool list when MCP tools are added or removed during a session.
 - [agentscope-ai/QwenPaw #9149](https://github.com/agentscope-ai/QwenPaw/pull/9149) — preserves the unread portion of a truncated line.
 - [agentscope-ai/QwenPaw #9151](https://github.com/agentscope-ai/QwenPaw/pull/9151) — counts lines correctly when a file ends with a newline.
 - [agentscope-ai/ReMe #845](https://github.com/agentscope-ai/ReMe/pull/845) — keeps existing front matter intact when editing a note body.
@@ -42,6 +42,7 @@ Snapshot from December 15, 2026. Use the live lists for current status. [Live me
 - [infiniflow/ragflow #23382](https://github.com/infiniflow/ragflow/pull/23382) — continues resolving template references when an optional value is missing.
 - [infiniflow/ragflow #23519](https://github.com/infiniflow/ragflow/pull/23519) — keeps a queued cleanup task from removing indexed documents after deletion sync is turned off.
 - [infiniflow/ragflow #23611](https://github.com/infiniflow/ragflow/pull/23611) — raises an HTTP error when a failed download would otherwise return an error page as file bytes.
+- [infiniflow/ragflow #23678](https://github.com/infiniflow/ragflow/pull/23678) — checks the HTTP status before reading a streaming `Session.ask()` response, so a 502 or 500 raises instead of ending silently or returning an answer.
 - [langgenius/dify #48089](https://github.com/langgenius/dify/pull/48089) — Swagger 2.0 tools dropped `body` and `formData` parameters.
 - [OpenBMB/PilotDeck #773](https://github.com/OpenBMB/PilotDeck/pull/773) — preserves the UTF-8 byte-order mark when checking whether a file has changed.
 - [openclaw/openclaw #215632](https://github.com/openclaw/openclaw/pull/215632) — Voice Wake and push-to-talk ignored the microphone picked in Settings.
@@ -55,8 +56,9 @@ Snapshot from December 15, 2026. Use the live lists for current status. [Live me
 
 </details>
 
-### Closed without merge (1)
+### Closed without merge (2)
 
+- [agentscope-ai/agentscope #4662](https://github.com/agentscope-ai/agentscope/pull/4662) — proposed keeping split tool responses contiguous in five formatters.
 - [huggingface/transformers #51902](https://github.com/huggingface/transformers/pull/51902) — proposed keeping evaluation defaults out of the model’s generation config.
 
 [All of my pull requests](https://github.com/search?q=author%3Ayan-debuger+type%3Apr&type=pullrequests)
