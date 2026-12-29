@@ -18,8 +18,9 @@ For a bug fix, the crew first reproduces the problem on the target branch. We ru
 
 Snapshot from December 29, 2026. Use the live lists for current status. [Live merged PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Amerged&type=pullrequests) · [Live open PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aopen&type=pullrequests) · [Closed without merge](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aclosed+is%3Aunmerged&type=pullrequests)
 
-### Merged (9)
+### Merged (10)
 
+- [modelscope/ms-swift #10970](https://github.com/modelscope/ms-swift/pull/10970): keeps Llama 3 and Llama 4 tool calls that were dropped when the last argument was an object.
 - [alibaba/open-code-review #2455](https://github.com/alibaba/open-code-review/pull/2455): skips empty files that `ocr scan` could still send to the model.
 - [TencentCloud/CubeSandbox #2718](https://github.com/TencentCloud/CubeSandbox/pull/2718): keeps the data and chart fields in Go execution results.
 - [bytedance/deer-flow #9692](https://github.com/bytedance/deer-flow/pull/9692): sends scheduled task results to the owner’s private DingTalk chat. The switch is off until someone turns it on.
@@ -33,7 +34,7 @@ Snapshot from December 29, 2026. Use the live lists for current status. [Live me
 ### Open pull requests
 
 <details>
-<summary>26 open on December 29, 2026</summary>
+<summary>25 open on December 29, 2026</summary>
 
 - [QwenLM/qwen-code #20733](https://github.com/QwenLM/qwen-code/pull/20733): refreshes the model’s tool list when MCP tools are added or removed during a session.
 - [agentscope-ai/QwenPaw #9149](https://github.com/agentscope-ai/QwenPaw/pull/9149): preserves the unread portion of a truncated line.
@@ -51,7 +52,6 @@ Snapshot from December 29, 2026. Use the live lists for current status. [Live me
 - [infiniflow/ragflow #23611](https://github.com/infiniflow/ragflow/pull/23611): raises an HTTP error when a failed download would otherwise return an error page as file bytes.
 - [infiniflow/ragflow #23678](https://github.com/infiniflow/ragflow/pull/23678): checks the HTTP status before reading a streaming `Session.ask()` response, so a 502 or 500 raises instead of ending silently or returning an answer.
 - [langgenius/dify #48089](https://github.com/langgenius/dify/pull/48089): Swagger 2.0 tools dropped `body` and `formData` parameters.
-- [modelscope/ms-swift #10970](https://github.com/modelscope/ms-swift/pull/10970): Llama 3 and Llama 4 tool calls were dropped when the last argument was an object.
 - [OpenBMB/PilotDeck #773](https://github.com/OpenBMB/PilotDeck/pull/773): preserves the UTF-8 byte-order mark when checking whether a file has changed.
 - [openclaw/openclaw #215632](https://github.com/openclaw/openclaw/pull/215632): Voice Wake and push-to-talk ignored the microphone picked in Settings.
 - [sgl-project/sglang #56570](https://github.com/sgl-project/sglang/pull/56570): `/v1/completions` accepted `best_of` values it then ignored.
