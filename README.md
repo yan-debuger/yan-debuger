@@ -16,10 +16,12 @@ For a bug fix, the crew first reproduces the problem on the target branch. We ru
 
 ## Record
 
-Snapshot from December 28, 2026. Use the live lists for current status. [Live merged PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Amerged&type=pullrequests) · [Live open PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aopen&type=pullrequests) · [Closed without merge](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aclosed+is%3Aunmerged&type=pullrequests)
+Snapshot from December 29, 2026. Use the live lists for current status. [Live merged PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Amerged&type=pullrequests) · [Live open PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aopen&type=pullrequests) · [Closed without merge](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aclosed+is%3Aunmerged&type=pullrequests)
 
-### Merged (7)
+### Merged (9)
 
+- [alibaba/open-code-review #2455](https://github.com/alibaba/open-code-review/pull/2455): skips empty files that `ocr scan` could still send to the model.
+- [TencentCloud/CubeSandbox #2718](https://github.com/TencentCloud/CubeSandbox/pull/2718): keeps the data and chart fields in Go execution results.
 - [bytedance/deer-flow #9692](https://github.com/bytedance/deer-flow/pull/9692): sends scheduled task results to the owner’s private DingTalk chat. The switch is off until someone turns it on.
 - [bytedance/deer-flow #9093](https://github.com/bytedance/deer-flow/pull/9093): checks DingTalk’s delivery result before marking a Markdown reply as sent.
 - [infiniflow/ragflow #23377](https://github.com/infiniflow/ragflow/pull/23377): preserves the original destination URL in DuckDuckGo results, including encoded characters.
@@ -31,7 +33,7 @@ Snapshot from December 28, 2026. Use the live lists for current status. [Live me
 ### Open pull requests
 
 <details>
-<summary>27 open on December 28, 2026</summary>
+<summary>26 open on December 29, 2026</summary>
 
 - [QwenLM/qwen-code #20733](https://github.com/QwenLM/qwen-code/pull/20733): refreshes the model’s tool list when MCP tools are added or removed during a session.
 - [agentscope-ai/QwenPaw #9149](https://github.com/agentscope-ai/QwenPaw/pull/9149): preserves the unread portion of a truncated line.
@@ -39,7 +41,6 @@ Snapshot from December 28, 2026. Use the live lists for current status. [Live me
 - [agentscope-ai/QwenPaw #9413](https://github.com/agentscope-ai/QwenPaw/pull/9413): treats a timed-out skill scan as a failed check, so block mode no longer installs the skill.
 - [agentscope-ai/QwenPaw #9453](https://github.com/agentscope-ai/QwenPaw/pull/9453): flags skills that hide instructions behind look-alike characters or run a script straight from a download.
 - [agentscope-ai/ReMe #902](https://github.com/agentscope-ai/ReMe/pull/902): adds tests that a one-line body edit leaves the note header byte-for-byte unchanged.
-- [alibaba/open-code-review #2455](https://github.com/alibaba/open-code-review/pull/2455): skips empty files that `ocr scan` could still send to the model.
 - [bytedance/deer-flow #9040](https://github.com/bytedance/deer-flow/pull/9040): the `.skill` preview could show a nested `SKILL.md` instead of the skill's own.
 - [CherryHQ/cherry-studio #30641](https://github.com/CherryHQ/cherry-studio/pull/30641): stops keeping a second serialized copy of large tool results in memory after they are saved. Still a draft.
 - [hiyouga/LlamaFactory #11085](https://github.com/hiyouga/LlamaFactory/pull/11085): GaLore and APOLLO refused the `adamw_torch_fused` optimizer.
@@ -50,11 +51,11 @@ Snapshot from December 28, 2026. Use the live lists for current status. [Live me
 - [infiniflow/ragflow #23611](https://github.com/infiniflow/ragflow/pull/23611): raises an HTTP error when a failed download would otherwise return an error page as file bytes.
 - [infiniflow/ragflow #23678](https://github.com/infiniflow/ragflow/pull/23678): checks the HTTP status before reading a streaming `Session.ask()` response, so a 502 or 500 raises instead of ending silently or returning an answer.
 - [langgenius/dify #48089](https://github.com/langgenius/dify/pull/48089): Swagger 2.0 tools dropped `body` and `formData` parameters.
+- [modelscope/ms-swift #10970](https://github.com/modelscope/ms-swift/pull/10970): Llama 3 and Llama 4 tool calls were dropped when the last argument was an object.
 - [OpenBMB/PilotDeck #773](https://github.com/OpenBMB/PilotDeck/pull/773): preserves the UTF-8 byte-order mark when checking whether a file has changed.
 - [openclaw/openclaw #215632](https://github.com/openclaw/openclaw/pull/215632): Voice Wake and push-to-talk ignored the microphone picked in Settings.
 - [sgl-project/sglang #56570](https://github.com/sgl-project/sglang/pull/56570): `/v1/completions` accepted `best_of` values it then ignored.
 - [TencentCloud/CubeSandbox #2717](https://github.com/TencentCloud/CubeSandbox/pull/2717): adds Go SDK support for managing code execution contexts.
-- [TencentCloud/CubeSandbox #2718](https://github.com/TencentCloud/CubeSandbox/pull/2718): keeps the data and chart fields in Go execution results.
 - [TencentCloud/CubeSandbox #2719](https://github.com/TencentCloud/CubeSandbox/pull/2719): adds an optional timeout for stalled response reads in the Go SDK.
 - [TencentCloud/Octop #3804](https://github.com/TencentCloud/Octop/pull/3804): keeps a scheduled run closed when a late approval arrives after the run was marked failed.
 - [Tencent/teamai-cli #2363](https://github.com/Tencent/teamai-cli/pull/2363): preserves working-tree edits when resolving a conflict during report sync.
