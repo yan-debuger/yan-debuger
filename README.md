@@ -36,7 +36,7 @@ Snapshot from December 31, 2026. Use the live lists for current status. [Live me
 ### Open pull requests
 
 <details>
-<summary>23 open on December 31, 2026</summary>
+<summary>24 open on December 31, 2026</summary>
 
 - [QwenLM/qwen-code #20733](https://github.com/QwenLM/qwen-code/pull/20733): refreshes the model’s tool list when MCP tools are added or removed during a session.
 - [agentscope-ai/QwenPaw #9149](https://github.com/agentscope-ai/QwenPaw/pull/9149): preserves the unread portion of a truncated line.
@@ -45,6 +45,7 @@ Snapshot from December 31, 2026. Use the live lists for current status. [Live me
 - [agentscope-ai/QwenPaw #9453](https://github.com/agentscope-ai/QwenPaw/pull/9453): flags skills that hide instructions behind look-alike characters or run a script straight from a download.
 - [agentscope-ai/ReMe #902](https://github.com/agentscope-ai/ReMe/pull/902): adds tests that a one-line body edit leaves the note header byte-for-byte unchanged.
 - [bytedance/deer-flow #9040](https://github.com/bytedance/deer-flow/pull/9040): the `.skill` preview could show a nested `SKILL.md` instead of the skill's own.
+- [bytedance/deer-flow #10178](https://github.com/bytedance/deer-flow/pull/10178): an unquoted `off` in config.yaml stopped the whole file from loading for two settings.
 - [CherryHQ/cherry-studio #30641](https://github.com/CherryHQ/cherry-studio/pull/30641): stops keeping a second serialized copy of large tool results in memory after they are saved. Still a draft.
 - [hiyouga/LlamaFactory #11085](https://github.com/hiyouga/LlamaFactory/pull/11085): GaLore and APOLLO refused the `adamw_torch_fused` optimizer.
 - [infiniflow/ragflow #23381](https://github.com/infiniflow/ragflow/pull/23381): passes the candidate count to reranking providers when the caller omits the result limit.
