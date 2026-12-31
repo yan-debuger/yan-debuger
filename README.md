@@ -16,10 +16,11 @@ For a bug fix, the crew first reproduces the problem on the target branch. We ru
 
 ## Record
 
-Snapshot from December 29, 2026. Use the live lists for current status. [Live merged PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Amerged&type=pullrequests) · [Live open PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aopen&type=pullrequests) · [Closed without merge](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aclosed+is%3Aunmerged&type=pullrequests)
+Snapshot from December 31, 2026. Use the live lists for current status. [Live merged PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Amerged&type=pullrequests) · [Live open PRs](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aopen&type=pullrequests) · [Closed without merge](https://github.com/search?q=author%3Ayan-debuger+is%3Apr+is%3Aclosed+is%3Aunmerged&type=pullrequests)
 
-### Merged (11)
+### Merged (12)
 
+- [infiniflow/ragflow #23380](https://github.com/infiniflow/ragflow/pull/23380): keeps documents with the same hit count in a stable order from one query to the next.
 - [Tencent/teamai-cli #2363](https://github.com/Tencent/teamai-cli/pull/2363): preserves working-tree edits when resolving a conflict during report sync.
 - [modelscope/ms-swift #10970](https://github.com/modelscope/ms-swift/pull/10970): keeps Llama 3 and Llama 4 tool calls that were dropped when the last argument was an object.
 - [alibaba/open-code-review #2455](https://github.com/alibaba/open-code-review/pull/2455): skips empty files that `ocr scan` could still send to the model.
@@ -35,7 +36,7 @@ Snapshot from December 29, 2026. Use the live lists for current status. [Live me
 ### Open pull requests
 
 <details>
-<summary>24 open on December 29, 2026</summary>
+<summary>23 open on December 31, 2026</summary>
 
 - [QwenLM/qwen-code #20733](https://github.com/QwenLM/qwen-code/pull/20733): refreshes the model’s tool list when MCP tools are added or removed during a session.
 - [agentscope-ai/QwenPaw #9149](https://github.com/agentscope-ai/QwenPaw/pull/9149): preserves the unread portion of a truncated line.
@@ -46,7 +47,6 @@ Snapshot from December 29, 2026. Use the live lists for current status. [Live me
 - [bytedance/deer-flow #9040](https://github.com/bytedance/deer-flow/pull/9040): the `.skill` preview could show a nested `SKILL.md` instead of the skill's own.
 - [CherryHQ/cherry-studio #30641](https://github.com/CherryHQ/cherry-studio/pull/30641): stops keeping a second serialized copy of large tool results in memory after they are saved. Still a draft.
 - [hiyouga/LlamaFactory #11085](https://github.com/hiyouga/LlamaFactory/pull/11085): GaLore and APOLLO refused the `adamw_torch_fused` optimizer.
-- [infiniflow/ragflow #23380](https://github.com/infiniflow/ragflow/pull/23380): documents with the same hit count came back in a random order on every query.
 - [infiniflow/ragflow #23381](https://github.com/infiniflow/ragflow/pull/23381): passes the candidate count to reranking providers when the caller omits the result limit.
 - [infiniflow/ragflow #23382](https://github.com/infiniflow/ragflow/pull/23382): continues resolving template references when an optional value is missing.
 - [infiniflow/ragflow #23519](https://github.com/infiniflow/ragflow/pull/23519): keeps a queued cleanup task from removing indexed documents after deletion sync is turned off.
